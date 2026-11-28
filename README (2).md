@@ -32,16 +32,16 @@ Businesses need to understand their customers to market effectively. This projec
 ## 🖼️ Visualisations
 
 ### Cluster Scatter Plot
-![Clusters](viz_01_hero_clusters.png)
+<img width="644" height="466" alt="Screenshot 2026-11-28 184555" src="https://github.com/user-attachments/assets/c28cf94f-49ee-43e1-9eb8-46c42b887158" />
 
 ### Cluster Size Distribution
-![Sizes](viz_02_cluster_sizes.png)
+<img width="1286" height="637" alt="image" src="https://github.com/user-attachments/assets/2dd8dfb9-9370-431e-9c67-f47bc31e58b1" />
 
 ### Cluster Profile Heatmap
-![Heatmap](viz_03_profile_heatmap.png)
+<img width="1099" height="507" alt="image" src="https://github.com/user-attachments/assets/d9777505-7b9f-489c-8da9-43793f8fda6a" />
 
 ### Silhouette Analysis
-![Silhouette](viz_04_silhouette.png)
+<img width="1156" height="767" alt="image" src="https://github.com/user-attachments/assets/1f8d9b6f-4275-4150-87e5-90270c33ad6d" />
 
 ---
 
@@ -83,8 +83,8 @@ customer-segmentation/
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/YOUR_USERNAME/customer-segmentation.git
-cd customer-segmentation
+git clone https://github.com/sharikaanjum/customer-segmentation-kmeans
+cd customer-segmentation-kmeans
 ```
 
 **2. Install dependencies**
@@ -134,5 +134,6 @@ Raw Data → EDA → StandardScaler → Elbow Method → K-Means (k=5) → Silho
 
 ## 🙋 Author
 
-**Your Name**  
-[LinkedIn](https://linkedin.com/in/yourprofile) · [GitHub](https://github.com/yourusername)
+**Sharika Anjum **  
+[LinkedIn]-- https://www.linkedin.com/in/sharika-anjum-5b67712b5/
+[GitHub]-- https://github.com/sharikaanjum
